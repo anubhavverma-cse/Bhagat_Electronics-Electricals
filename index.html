@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhagat Electronics & Electricals - Atheha</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-left">
+                <span>Welcome to Bhagat Electronics & Electricals - Atheha, Pratapgarh</span>
+            </div>
+            <div class="top-right">
+                <a href="#"><i class="fas fa-map-marker-alt"></i> Gauriganj Road, Atheha</a>
+                <a href="#"><i class="fas fa-phone"></i> +91 8795391467</a>
+                <a href="#" onclick="openAuthModal('login')"><i class="fas fa-user"></i> My Account</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Main -->
+    <header class="header-main">
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="#">
+                    <h1>Bhagat<span>.</span></h1>
+                    <div style="font-size: 12px; font-weight: bold; color: var(--text-light); letter-spacing: 1px; margin-top: -5px; text-transform: uppercase;">Electronics & Electricals</div>
+                </a>
+            </div>
+
+            <div class="search-wrap">
+                <form onsubmit="event.preventDefault();" class="search-form">
+                    <input type="text" id="searchInput" placeholder="Search for Fans, Wires, Switches...">
+                    <select class="search-category" id="searchCategory">
+                        <option value="all">All Categories</option>
+                        <option value="appliances">Home Appliances</option>
+                        <option value="electricals">Electrical Spares</option>
+                        <option value="lighting">Lighting & LEDs</option>
+                        <option value="tools">Hardware Tools</option>
+                    </select>
+                    <button type="submit" class="search-btn"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+
+            <div class="header-actions">
+                <a href="#" class="action-icon" title="Compare"><i class="fas fa-random"></i></a>
+                <a href="#" class="action-icon" title="Wishlist"><i class="far fa-heart"></i></a>
+                <div class="cart-dropdown">
+                    <a href="#" class="action-icon" title="Cart">
+                        <i class="fas fa-shopping-basket"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <div class="cart-total">
+                        <span class="total-label">₹0.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="nav-menu">
+        <div class="container nav-inner">
+            <div class="departments-menu-title">
+                <i class="fas fa-list"></i> Shop Categories
+            </div>
+            <ul class="main-nav-links">
+                <li><a href="#" class="active">Today's Deals</a></li>
+                <li><a href="#">Top Selling Brands</a></li>
+                <li><a href="#">Electrical Fitings</a></li>
+                <li><a href="#">Home Services</a></li>
+            </ul>
+            <div class="nav-right">
+                <i class="fab fa-whatsapp" style="color: #25D366; font-size: 18px; margin-right: 5px;"></i> Order via WhatsApp
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <main class="container main-layout">
+        
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <ul class="department-list">
+                <li onclick="filterProducts('all')"><a href="#">View All Items</a></li>
+                <li onclick="filterProducts('appliances')"><a href="#">Fans & Coolers <i class="fas fa-chevron-right"></i></a></li>
+                <li onclick="filterProducts('electricals')"><a href="#">Wires & Cables <i class="fas fa-chevron-right"></i></a></li>
+                <li onclick="filterProducts('electricals')"><a href="#">Switches & MCB <i class="fas fa-chevron-right"></i></a></li>
+                <li onclick="filterProducts('lighting')"><a href="#">LED Bulbs & Lights <i class="fas fa-chevron-right"></i></a></li>
+                <li onclick="filterProducts('appliances')"><a href="#">Mixer & Irons <i class="fas fa-chevron-right"></i></a></li>
+                <li onclick="filterProducts('appliances')"><a href="#">Speakers & Audio <i class="fas fa-chevron-right"></i></a></li>
+                <li onclick="filterProducts('tools')"><a href="#">Repairing Tools <i class="fas fa-chevron-right"></i></a></li>
+            </ul>
+
+            <!-- Shop Info Banner -->
+            <div style="margin-top: 20px; border: 1px solid var(--border-color); border-radius: 5px; padding: 20px; text-align: center; background: #fff;">
+                <h4 style="margin-bottom: 10px; color: var(--text-dark);">Visit Our Store</h4>
+                <p style="font-size: 13px; color: var(--text-light); line-height: 1.5; margin-bottom: 15px;">
+                    We provide the best quality electronic and electrical items alongside spare parts at reasonable prices in Atheha!
+                </p>
+                <div style="font-weight: bold; color: var(--primary-color);">Open Mon-Sat</div>
+            </div>
+        </aside>
+
+        <!-- Right Content Area -->
+        <div class="content-area">
+            
+            <!-- Hero Slider -->
+            <div class="hero-slider" style="background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);">
+                <div class="hero-content">
+                    <span class="hero-badge">SUMMER SALE ACTIVE</span>
+                    <h2 style="font-size: 36px;">HIGH SPEED CEILING FANS & COOLERS</h2>
+                    <div class="hero-price">
+                        STARTING FROM <span>₹1,250<sup>00</sup></span>
+                    </div>
+                    <button class="hero-btn" onclick="filterProducts('appliances')">Shop Now</button>
+                </div>
+                <div class="hero-image">
+                    <img src="https://loremflickr.com/500/500/fan" style="border-radius: 10px;" alt="Ceiling Fans">
+                </div>
+            </div>
+
+            <!-- Categories Banner Row -->
+            <div class="banner-cards">
+                <div class="b-card" onclick="filterProducts('lighting')">
+                    <div class="b-card-text">
+                        <h4>BRIGHT LED BULBS & LIGHTING</h4>
+                        <a href="#">View collection <i class="fas fa-chevron-circle-right"></i></a>
+                    </div>
+                    <img src="https://loremflickr.com/150/150/bulb" alt="LED Bulbs">
+                </div>
+                <div class="b-card" onclick="filterProducts('electricals')">
+                    <div class="b-card-text">
+                        <h4>PREMIUM WIRES & SWITCHES</h4>
+                        <a href="#">View collection <i class="fas fa-chevron-circle-right"></i></a>
+                    </div>
+                    <img src="https://loremflickr.com/150/150/cable" alt="Electrical Wires">
+                </div>
+                <div class="b-card" onclick="filterProducts('appliances')">
+                    <div class="b-card-text">
+                        <h4>KITCHEN & HOME APPLIANCES</h4>
+                        <a href="#">View collection <i class="fas fa-chevron-circle-right"></i></a>
+                    </div>
+                    <img src="https://loremflickr.com/150/150/mixer,grinder" alt="Home Appliances">
+                </div>
+            </div>
+
+            <!-- Product Tabs -->
+            <div class="product-tabs">
+                <h3 class="active" onclick="filterProducts('all')">Featured Items</h3>
+                <h3 onclick="filterProducts('appliances')">Home Appliances</h3>
+                <h3 onclick="filterProducts('electricals')">Electrical Spares</h3>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="electro-grid" id="productGrid">
+                <!-- Products injected via JS -->
+            </div>
+            
+            <div class="load-more">
+                <button id="loadMoreBtn" onclick="loadMoreProducts()">Load More Products <i class="fas fa-sync-alt"></i></button>
+            </div>
+            
+        </div>
+    </main>
+
+    <!-- Product Details Modal (Electro Style) -->
+    <div id="productModal" class="modal">
+        <div class="modal-content electro-modal">
+            <span class="close-btn" onclick="closeModal('productModal')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image-col">
+                    <img id="modalImage" src="" alt="Product">
+                </div>
+                <div class="modal-info-col">
+                    <div class="modal-cat" id="modalCat">Category</div>
+                    <h2 id="modalTitle">Product Title</h2>
+                    <div class="modal-rating">
+                        <i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star-half-alt active"></i>
+                        <span>Local Shop Guarantee</span>
+                    </div>
+                    <div class="modal-price-wrap">
+                        <span id="modalPrice" class="price">₹0</span>
+                        <span id="modalOriginalPrice" class="org-price">₹0</span>
+                    </div>
+                    <p class="modal-desc" id="modalDescText">Product description. Best quality electricals from Bhagat Electronics.</p>
+                    <ul class="modal-specs">
+                        <li><i class="fas fa-check-circle"></i> 100% Genuine Quality</li>
+                        <li><i class="fas fa-check-circle"></i> Warranty Provided</li>
+                        <li><i class="fas fa-check-circle"></i> Available at Store</li>
+                    </ul>
+                    <div class="modal-actions">
+                        <a id="modalBuyBtn" href="#" target="_blank" class="add-to-cart-btn" style="background: #25D366; color: #fff;">
+                            <i class="fab fa-whatsapp"></i> INQUIRE / BUY NOW
+                        </a>
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i> Add to Wishlist</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login/Register Modal -->
+    <div id="authModal" class="modal">
+        ... (Auth modal intact, replaced below)
+        <div class="modal-content auth-modal">
+            <span class="close-btn" onclick="closeModal('authModal')">&times;</span>
+            <div class="auth-tabs">
+                <button class="auth-tab active" onclick="switchAuthMode('login')">Login</button>
+                <button class="auth-tab" onclick="switchAuthMode('register')">Register</button>
+            </div>
+            
+            <div class="auth-body">
+                <!-- Login -->
+                <form id="loginForm" onsubmit="handleAuth(event, 'login')">
+                    <div style="text-align: center; margin-bottom: 20px;">
+                        <h3 style="color: var(--text-dark);">Welcome Back</h3>
+                        <p style="font-size: 13px; color: var(--text-light);">Log in to your Bhagat Electronics account.</p>
+                    </div>
+                    <div class="form-group">
+                        <label>Email address *</label>
+                        <input type="email" id="loginEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Password *</label>
+                        <input type="password" id="loginPassword" required>
+                    </div>
+                    <div class="form-options">
+                        <label><input type="checkbox"> Remember me</label>
+                        <a href="#">Lost password?</a>
+                    </div>
+                    <button type="submit" class="auth-submit">Log in</button>
+                </form>
+
+                <!-- Register -->
+                <form id="registerForm" onsubmit="handleAuth(event, 'register')" style="display: none;">
+                    <div style="text-align: center; margin-bottom: 20px;">
+                        <h3 style="color: var(--text-dark);">Create Account</h3>
+                        <p style="font-size: 13px; color: var(--text-light);">Join Bhagat Electronics for special offers!</p>
+                    </div>
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" id="regName" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email address *</label>
+                        <input type="email" id="regEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Password *</label>
+                        <input type="password" id="regPassword" required>
+                    </div>
+                    <p class="privacy-text">Your personal data will be used to process your orders and support your experience on our website.</p>
+                    <button type="submit" class="auth-submit">Register</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast">Action completed!</div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-widget">
+                <h1 class="footer-logo">Bhagat<span>.</span></h1>
+                <div class="contact-info">
+                    <div class="contact-icon"><i class="fas fa-headset"></i></div>
+                    <div class="contact-text">
+                        <span>Call us for Inquiries!</span>
+                        <strong>+91 8795391467</strong><br>
+                        <strong>+91 9818231366</strong>
+                    </div>
+                </div>
+                <p><strong>Address:</strong><br>Gauriganj Road, Atheha<br>Pratapgarh, Uttar Pradesh</p>
+                <div style="margin-top: 15px;">
+                    <a href="https://wa.me/918795391467" target="_blank" style="display: inline-block; background: #25D366; color: white; padding: 10px 15px; border-radius: 5px; font-weight: bold;">
+                        <i class="fab fa-whatsapp"></i> Chat with us
+                    </a>
+                </div>
+            </div>
+            <div class="footer-widget">
+                <h3>Our Products</h3>
+                <ul>
+                    <li><a href="#">Home Appliances (Mixers, Irons)</a></li>
+                    <li><a href="#">Fans & Room Coolers</a></li>
+                    <li><a href="#">Lighting & LED Bulbs</a></li>
+                    <li><a href="#">Electrical Fitings (Wires, Switches)</a></li>
+                    <li><a href="#">Speakers & Audio Systems</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">Store Location</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Warranty Policies</a></li>
+                    <li><a href="#">My Account</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Bhagat Electronics & Electricals. All Rights Reserved.</p>
+                <div class="payment-methods">
+                    <span style="font-size: 14px; font-weight: bold; margin-right: 10px; color: var(--text-dark);">We Accept:</span>
+                    <i class="fas fa-money-bill-wave" title="Cash"></i>
+                    <i class="fas fa-qrcode" title="UPI"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
